@@ -1,0 +1,122 @@
+[
+    {
+        "member_id": 101,
+        "name": "Aditya Rao",
+        "email": "aditya.rao@example.com",
+        "city": "Delhi",
+        "age": 20,
+        "membership_type": "Student"
+    },
+    {
+        "member_id": 102,
+        "name": "Neha Sethi",
+        "email": "neha.sethi@example.com",
+        "city": "Mumbai",
+        "age": 34,
+        "membership_type": "Premium"
+    },
+    {
+        "member_id": 103,
+        "name": "Rohit Chawla",
+        "email": "rohit.chawla@example.com",
+        "city": "Delhi",
+        "age": 41,
+        "membership_type": "Standard"
+    },
+    {
+        "member_id": 104,
+        "name": "Pallavi Nair",
+        "email": "pallavi.nair@example.com",
+        "city": "Kochi",
+        "age": 23,
+        "membership_type": "Student"
+    },
+    {
+        "member_id": 105,
+        "name": "Sameer Qureshi",
+        "email": "sameer.qureshi@example.com",
+        "city": "Hyderabad",
+        "age": 29,
+        "membership_type": "Standard"
+    },
+    {
+        "member_id": 106,
+        "name": "Kavya Shetty",
+        "email": "kavya.shetty@example.com",
+        "city": "Bengaluru",
+        "age": 19,
+        "membership_type": "Student"
+    },
+    {
+        "member_id": 107,
+        "name": "Gaurav Tiwari",
+        "email": "gaurav.tiwari@example.com",
+        "city": "Lucknow",
+        "age": 52,
+        "membership_type": "Premium"
+    },
+    {
+        "member_id": 108,
+        "name": "Ritika Ghosh",
+        "email": "ritika.ghosh@example.com",
+        "city": "Kolkata",
+        "age": 27,
+        "membership_type": "Standard"
+    },
+    {
+        "member_id": 109,
+        "name": "Manish Pandey",
+        "email": "manish.pandey@example.com",
+        "city": "Pune",
+        "age": 36,
+        "membership_type": "Premium"
+    },
+    {
+        "member_id": 110,
+        "name": "Anjali Bhatt",
+        "email": "anjali.bhatt@example.com",
+        "city": "Ahmedabad",
+        "age": 22,
+        "membership_type": "Student"
+    },
+    {
+        "member_id": 111,
+        "name": "Tarun Malik",
+        "email": "tarun.malik@example.com",
+        "city": "Delhi",
+        "age": 31,
+        "membership_type": "Standard"
+    },
+    {
+        "member_id": 112,
+        "name": "Shreya Iyer",
+        "email": "shreya.iyer@example.com",
+        "city": "Chennai",
+        "age": 25,
+        "membership_type": "Student"
+    },
+    {
+        "member_id": 113,
+        "name": "Deepak Joshi",
+        "email": "deepak.joshi@example.com",
+        "city": "Jaipur",
+        "age": 45,
+        "membership_type": "Premium"
+    },
+    {
+        "member_id": 114,
+        "name": "Nidhi Agarwal",
+        "email": "nidhi.agarwal@example.com",
+        "city": "Chandigarh",
+        "age": 28,
+        "membership_type": "Standard"
+    },
+    {
+        "member_id": 115,
+        "name": "Yuvraj Sinha",
+        "email": "yuvraj.sinha@example.com",
+        "city": "Mumbai",
+        "age": 18,
+        "membership_type": "Student"
+    }
+]

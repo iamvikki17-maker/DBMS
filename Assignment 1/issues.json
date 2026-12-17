@@ -1,0 +1,662 @@
+[
+    {
+        "issue_id": 301,
+        "member_id": 101,
+        "issue_date": {
+            "$date": "2026-10-01T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-15T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 201,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 302,
+        "member_id": 108,
+        "issue_date": {
+            "$date": "2026-10-04T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-18T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 204,
+                "quantity": 1
+            },
+            {
+                "book_id": 209,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    },
+    {
+        "issue_id": 303,
+        "member_id": 115,
+        "issue_date": {
+            "$date": "2026-10-07T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-21T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 207,
+                "quantity": 1
+            },
+            {
+                "book_id": 212,
+                "quantity": 1
+            },
+            {
+                "book_id": 217,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 60,
+        "status": "Overdue"
+    },
+    {
+        "issue_id": 304,
+        "member_id": 107,
+        "issue_date": {
+            "$date": "2026-10-10T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-24T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 210,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 450,
+        "status": "Lost"
+    },
+    {
+        "issue_id": 305,
+        "member_id": 114,
+        "issue_date": {
+            "$date": "2026-10-13T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-27T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 213,
+                "quantity": 1
+            },
+            {
+                "book_id": 218,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 306,
+        "member_id": 106,
+        "issue_date": {
+            "$date": "2026-10-16T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-30T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 216,
+                "quantity": 1
+            },
+            {
+                "book_id": 201,
+                "quantity": 1
+            },
+            {
+                "book_id": 206,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    },
+    {
+        "issue_id": 307,
+        "member_id": 113,
+        "issue_date": {
+            "$date": "2026-10-19T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-02T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 219,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 55,
+        "status": "Overdue"
+    },
+    {
+        "issue_id": 308,
+        "member_id": 105,
+        "issue_date": {
+            "$date": "2026-10-22T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-05T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 202,
+                "quantity": 1
+            },
+            {
+                "book_id": 207,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 1249,
+        "status": "Lost"
+    },
+    {
+        "issue_id": 309,
+        "member_id": 112,
+        "issue_date": {
+            "$date": "2026-10-25T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-08T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 205,
+                "quantity": 1
+            },
+            {
+                "book_id": 210,
+                "quantity": 1
+            },
+            {
+                "book_id": 215,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 310,
+        "member_id": 104,
+        "issue_date": {
+            "$date": "2026-10-28T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-11T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 208,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    },
+    {
+        "issue_id": 311,
+        "member_id": 111,
+        "issue_date": {
+            "$date": "2026-10-31T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-14T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 211,
+                "quantity": 1
+            },
+            {
+                "book_id": 216,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 50,
+        "status": "Overdue"
+    },
+    {
+        "issue_id": 312,
+        "member_id": 103,
+        "issue_date": {
+            "$date": "2026-11-03T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-17T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 214,
+                "quantity": 1
+            },
+            {
+                "book_id": 219,
+                "quantity": 1
+            },
+            {
+                "book_id": 204,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 1769,
+        "status": "Lost"
+    },
+    {
+        "issue_id": 313,
+        "member_id": 110,
+        "issue_date": {
+            "$date": "2026-11-06T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-20T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 217,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 314,
+        "member_id": 102,
+        "issue_date": {
+            "$date": "2026-11-09T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-23T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 220,
+                "quantity": 1
+            },
+            {
+                "book_id": 205,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    },
+    {
+        "issue_id": 315,
+        "member_id": 109,
+        "issue_date": {
+            "$date": "2026-11-12T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-26T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 203,
+                "quantity": 1
+            },
+            {
+                "book_id": 208,
+                "quantity": 1
+            },
+            {
+                "book_id": 213,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 70,
+        "status": "Overdue"
+    },
+    {
+        "issue_id": 316,
+        "member_id": 101,
+        "issue_date": {
+            "$date": "2026-11-15T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-29T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 206,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 1200,
+        "status": "Lost"
+    },
+    {
+        "issue_id": 317,
+        "member_id": 108,
+        "issue_date": {
+            "$date": "2026-11-18T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-12-02T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 209,
+                "quantity": 1
+            },
+            {
+                "book_id": 214,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 318,
+        "member_id": 115,
+        "issue_date": {
+            "$date": "2026-11-21T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-12-05T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 212,
+                "quantity": 1
+            },
+            {
+                "book_id": 217,
+                "quantity": 1
+            },
+            {
+                "book_id": 202,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    },
+    {
+        "issue_id": 319,
+        "member_id": 107,
+        "issue_date": {
+            "$date": "2026-11-24T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-12-08T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 215,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 65,
+        "status": "Overdue"
+    },
+    {
+        "issue_id": 320,
+        "member_id": 114,
+        "issue_date": {
+            "$date": "2026-11-27T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-12-11T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 218,
+                "quantity": 1
+            },
+            {
+                "book_id": 203,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 1599,
+        "status": "Lost"
+    },
+    {
+        "issue_id": 321,
+        "member_id": 106,
+        "issue_date": {
+            "$date": "2026-10-01T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-15T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 201,
+                "quantity": 1
+            },
+            {
+                "book_id": 206,
+                "quantity": 1
+            },
+            {
+                "book_id": 211,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 322,
+        "member_id": 113,
+        "issue_date": {
+            "$date": "2026-10-04T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-18T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 204,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    },
+    {
+        "issue_id": 323,
+        "member_id": 105,
+        "issue_date": {
+            "$date": "2026-10-07T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-21T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 207,
+                "quantity": 1
+            },
+            {
+                "book_id": 212,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 60,
+        "status": "Overdue"
+    },
+    {
+        "issue_id": 324,
+        "member_id": 112,
+        "issue_date": {
+            "$date": "2026-10-10T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-24T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 210,
+                "quantity": 1
+            },
+            {
+                "book_id": 215,
+                "quantity": 1
+            },
+            {
+                "book_id": 220,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 1050,
+        "status": "Lost"
+    },
+    {
+        "issue_id": 325,
+        "member_id": 104,
+        "issue_date": {
+            "$date": "2026-10-13T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-27T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 213,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 326,
+        "member_id": 111,
+        "issue_date": {
+            "$date": "2026-10-16T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-10-30T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 216,
+                "quantity": 1
+            },
+            {
+                "book_id": 201,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    },
+    {
+        "issue_id": 327,
+        "member_id": 103,
+        "issue_date": {
+            "$date": "2026-10-19T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-02T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 219,
+                "quantity": 1
+            },
+            {
+                "book_id": 204,
+                "quantity": 1
+            },
+            {
+                "book_id": 209,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 55,
+        "status": "Overdue"
+    },
+    {
+        "issue_id": 328,
+        "member_id": 110,
+        "issue_date": {
+            "$date": "2026-10-22T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-05T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 202,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 350,
+        "status": "Lost"
+    },
+    {
+        "issue_id": 329,
+        "member_id": 102,
+        "issue_date": {
+            "$date": "2026-10-25T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-08T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 205,
+                "quantity": 1
+            },
+            {
+                "book_id": 210,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Returned"
+    },
+    {
+        "issue_id": 330,
+        "member_id": 109,
+        "issue_date": {
+            "$date": "2026-10-28T00:00:00Z"
+        },
+        "due_date": {
+            "$date": "2026-11-11T00:00:00Z"
+        },
+        "books": [
+            {
+                "book_id": 208,
+                "quantity": 1
+            },
+            {
+                "book_id": 213,
+                "quantity": 1
+            },
+            {
+                "book_id": 218,
+                "quantity": 1
+            }
+        ],
+        "fine_amount": 0,
+        "status": "Issued"
+    }
+]

@@ -1,0 +1,162 @@
+[
+    {
+        "book_id": 201,
+        "title": "Wings of Fire",
+        "author": "A. P. J. Abdul Kalam",
+        "category": "Biography",
+        "price": 299,
+        "copies_available": 8
+    },
+    {
+        "book_id": 202,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "category": "Fiction",
+        "price": 350,
+        "copies_available": 10
+    },
+    {
+        "book_id": 203,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "category": "Self-Help",
+        "price": 499,
+        "copies_available": 12
+    },
+    {
+        "book_id": 204,
+        "title": "Sapiens",
+        "author": "Yuval Noah Harari",
+        "category": "History",
+        "price": 599,
+        "copies_available": 7
+    },
+    {
+        "book_id": 205,
+        "title": "The Guide",
+        "author": "R. K. Narayan",
+        "category": "Fiction",
+        "price": 250,
+        "copies_available": 9
+    },
+    {
+        "book_id": 206,
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "category": "Computer Science",
+        "price": 1200,
+        "copies_available": 5
+    },
+    {
+        "book_id": 207,
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "category": "Computer Science",
+        "price": 899,
+        "copies_available": 6
+    },
+    {
+        "book_id": 208,
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "category": "Computer Science",
+        "price": 799,
+        "copies_available": 8
+    },
+    {
+        "book_id": 209,
+        "title": "The God of Small Things",
+        "author": "Arundhati Roy",
+        "category": "Fiction",
+        "price": 399,
+        "copies_available": 6
+    },
+    {
+        "book_id": 210,
+        "title": "Discovery of India",
+        "author": "Jawaharlal Nehru",
+        "category": "History",
+        "price": 450,
+        "copies_available": 5
+    },
+    {
+        "book_id": 211,
+        "title": "Rich Dad Poor Dad",
+        "author": "Robert Kiyosaki",
+        "category": "Finance",
+        "price": 350,
+        "copies_available": 11
+    },
+    {
+        "book_id": 212,
+        "title": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "category": "Finance",
+        "price": 420,
+        "copies_available": 9
+    },
+    {
+        "book_id": 213,
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "category": "Science",
+        "price": 550,
+        "copies_available": 6
+    },
+    {
+        "book_id": 214,
+        "title": "Cosmos",
+        "author": "Carl Sagan",
+        "category": "Science",
+        "price": 520,
+        "copies_available": 5
+    },
+    {
+        "book_id": 215,
+        "title": "Godan",
+        "author": "Munshi Premchand",
+        "category": "Fiction",
+        "price": 220,
+        "copies_available": 10
+    },
+    {
+        "book_id": 216,
+        "title": "Malgudi Days",
+        "author": "R. K. Narayan",
+        "category": "Fiction",
+        "price": 240,
+        "copies_available": 8
+    },
+    {
+        "book_id": 217,
+        "title": "Ikigai",
+        "author": "Hector Garcia",
+        "category": "Self-Help",
+        "price": 330,
+        "copies_available": 12
+    },
+    {
+        "book_id": 218,
+        "title": "Database System Concepts",
+        "author": "Abraham Silberschatz",
+        "category": "Computer Science",
+        "price": 1100,
+        "copies_available": 4
+    },
+    {
+        "book_id": 219,
+        "title": "India After Gandhi",
+        "author": "Ramachandra Guha",
+        "category": "History",
+        "price": 650,
+        "copies_available": 5
+    },
+    {
+        "book_id": 220,
+        "title": "The White Tiger",
+        "author": "Aravind Adiga",
+        "category": "Fiction",
+        "price": 380,
+        "copies_available": 7
+    }
+]
